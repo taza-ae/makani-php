@@ -13,7 +13,10 @@ use InvalidArgumentException;
  * (error < 1 mm inside zone 40R), with mainland Dubai and Hatta enclave polygon
  * disambiguation for ~100 km square collisions.
  *
- * Source: Taza (https://taza.ae/open-data/), MIT License.
+ * The JavaScript and Python library with the shared test vectors is
+ * https://github.com/taza-ae/makani.
+ *
+ * Source: Taza (https://taza.ae), makani-php. MIT licence.
  */
 final class Makani
 {
@@ -146,8 +149,10 @@ final class Makani
     public static function parse(string $input): array
     {
         $s = trim(self::westernDigits($input));
-        $s = (string) preg_replace('/^(makani|مكاني)\s*(no\.?|number|رقم)?\s*:?\s*/iu', '', $s);
-        $s = (string) preg_replace('/[\s\x{00A0}\x{200F}\x{200E}\-_.,\/]+/u', '', $s);
+        // Spaces include the Unicode space separators (no-break, thin, narrow), as in the JavaScript library.
+        $s = (string) preg_replace('/^[\s\p{Z}]+|[\s\p{Z}]+$/u', '', $s);
+        $s = (string) preg_replace('/^(makani|مكاني)[\s\p{Z}]*(no\.?|number|رقم)?[\s\p{Z}]*:?[\s\p{Z}]*/iu', '', $s);
+        $s = (string) preg_replace('/[\s\p{Z}\x{200F}\x{200E}\x{FEFF}\-_.,\/]+/u', '', $s);
         if (!preg_match('/^\d{10}$/', $s)) {
             throw new InvalidArgumentException('A Makani number has exactly 10 digits, e.g. 26036 71492.');
         }
