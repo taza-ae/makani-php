@@ -1,0 +1,44 @@
+{
+  "title": "makani-php: offline Makani number and coordinate conversion for Dubai, in PHP",
+  "description": "<p>PHP library that converts Dubai Makani numbers to WGS 84 coordinates and back, offline. Credit: Source: <a href=\"https://taza.ae/\">Taza</a>, makani-php.</p><p><a href=\"https://taza.ae/\">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "Makani",
+    "Dubai",
+    "UAE",
+    "geocoding",
+    "MGRS",
+    "UTM",
+    "PHP"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/taza-ae/makani",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://packagist.org/packages/taza-ae/makani",
+      "relation": "isVariantFormOf",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://taza.ae/open-data/",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/taza-ae",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    }
+  ],
+  "access_right": "open",
+  "language": "eng"
+}
