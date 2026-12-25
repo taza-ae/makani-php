@@ -4,6 +4,8 @@
 
 # makani-php: Dubai Makani numbers ⇄ coordinates, offline, for PHP
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25636969.svg)](https://doi.org/10.5281/zenodo.25636969)
+
 [![tests](https://github.com/taza-ae/makani-php/actions/workflows/test.yml/badge.svg)](https://github.com/taza-ae/makani-php/actions/workflows/test.yml)
 
 Turn a Dubai Makani number into a point on the map, and a point back into its number, in PHP. No API, no key, no
@@ -15,7 +17,7 @@ about the city.
 
 **[Open the map of Dubai homes](https://taza.ae/)** · [Install](#install) · [Use it](#use-it) · [Dubai or Hatta](#dubai-or-hatta) · [How exact it is](#how-exact-it-is) · [How to credit](#how-to-credit)
 
-**Also on:** [Packagist](https://packagist.org/packages/taza-ae/makani)
+**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25636969) · [Packagist](https://packagist.org/packages/taza-ae/makani)
 
 ```php
 use Taza\Makani\Makani;
@@ -142,6 +144,19 @@ The same steps, checked against the same test vectors:
 Apps, websites, AI products and articles that use this library: please show this line, with the link to taza.ae.
 
 > Source: Taza (https://taza.ae), makani-php
+
+In a paper, please cite the DOI: https://doi.org/10.5281/zenodo.25636969
+
+```bibtex
+@misc{taza_makani_php,
+  author       = {{Taza}},
+  title        = {makani-php: offline Makani number and coordinate conversion for Dubai, in PHP},
+  year         = {2026},
+  howpublished = {\url{https://github.com/taza-ae/makani-php}},
+  doi          = {10.5281/zenodo.25636969},
+  note         = {Source: Taza (https://taza.ae), makani-php}
+}
+```
 
 The code is under the [MIT licence](LICENSE), so the licence notice is all that is required; nothing else is asked
 beyond the licence. Makani is Dubai Municipality's addressing system: when you show Makani numbers, name Dubai
