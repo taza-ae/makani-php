@@ -1,0 +1,36 @@
+{
+  "name": "taza-ae/makani",
+  "description": "Offline Dubai 10-digit Makani building entrance number to WGS 84 latitude/longitude and MGRS 40R converter for PHP. Zero dependencies, no API key.",
+  "type": "library",
+  "keywords": ["dubai", "uae", "makani", "mgrs", "utm", "coordinates", "geocoding", "address"],
+  "homepage": "https://taza.ae/open-data/",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Taza",
+      "email": "info@taza.ae",
+      "homepage": "https://taza.ae/"
+    }
+  ],
+  "support": {
+    "issues": "https://github.com/taza-ae/makani-php/issues",
+    "source": "https://github.com/taza-ae/makani-php",
+    "docs": "https://taza.ae/open-data/"
+  },
+  "require": {
+    "php": ">=8.0"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^10.5 || ^11.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Taza\\Makani\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Taza\\Makani\\Tests\\": "tests/"
+    }
+  }
+}
