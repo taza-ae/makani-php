@@ -130,7 +130,7 @@ The same steps, checked against the same test vectors:
 |---|---|---|
 | JavaScript, Python | [makani](https://github.com/taza-ae/makani) | `npm install makani`, `pip install makani` |
 | Go | [makani-go](https://github.com/taza-ae/makani-go) | `go get github.com/taza-ae/makani-go` |
-| Rust | [makani-rs](https://github.com/taza-ae/makani-rs) | git dependency |
+| Rust | [makani](https://docs.rs/makani/latest/makani/) | `cargo add makani` |
 | Dart, Flutter | [makani-dart](https://github.com/taza-ae/makani-dart) | git dependency |
 | PHP | [makani-php](https://github.com/taza-ae/makani-php) | `composer require taza-ae/makani` |
 | R | [taza-dubai-r](https://github.com/taza-ae/taza-dubai-r) | R-universe |
